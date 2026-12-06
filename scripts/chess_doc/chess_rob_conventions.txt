@@ -1,0 +1,35 @@
+# the definition of x and y in open cv vs. numpy:
+rows
+(0,0) --> x in openCV  --> j in numpy
+|
+|                       o point: opencv would say this point has the coordinates (x=10, y=1)
+|                                numpy would say this point has the coordinates (i=1, j=10)
+|
+y in openCV / i in numpy
+
+# definition of corners in perception class:
+(00) -> (01) -> ... -> (08)
+(08) -> (09) -> ... -> (16)
+...
+...                 --> (64)
+
+# definition of corners in squares:
+--> x
+|              o c1      o c2
+|              o c4      o c4
+y
+
+# indexing of squares in Board:
+(00) -> (01) -> ... -> (07)
+(08) -> (09) -> ... -> (15)
+...
+...                 --> (63)
+
+# definition of chess square names and colors:
+a8/white    b8/black    ...     h8/black
+a7/black    b7/white    ...     h7/white
+...         ...         ...     ...
+a1/black    b1/white    ...     h1/white
+
+# definition of FEN (see also wikipedia):
+P, N, B, R, Q or K for white pieces or the lower-case variants for the black pieces.
